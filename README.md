@@ -55,9 +55,17 @@ Available for remote contract and freelance work: infrastructure, DevOps and Dev
 
 ---
 
+### 🧪 Public proof
+
+| Lab | What it measured | Repo |
+| :--- | :--- | :--- |
+| **Lab 01 · Hardened k3s + caddy-waf** | Response-body inspection is ~92% of WAF CPU cost (~21 vs ~1.7 CPU-ms/req; 200 RPS at 7.04 ms p95 without it); abrupt `kill -9` at 20 RPS failed 14 requests with `Local` vs 3 with `Cluster` (0 on graceful delete). | [Developmi/platform-labs](https://github.com/Developmi/platform-labs/tree/9845561257193c5348dcfb45e48e017e7ec6d3cf/labs/01-k3s-hardened) |
+
+---
+
 ### 📂 Featured Public Engineering
 
-Most of my client work is confidential and stays private. These public repositories show how I work, and reproducible labs with measured results are in progress:
+Most of my client work is confidential and stays private. These public repositories show how I work, and reproducible labs with measured results are in [Developmi/platform-labs](https://github.com/Developmi/platform-labs):
 
 * **[Hardened](https://github.com/Developmi/hardened):** Ansible hardening suite for bare metal and VPS on Debian 12 and Ubuntu 22.04. Mapped to NIST 800-53 and CIS, with a Tailscale private mesh, CrowdSec and SOPS + age secrets.
 * **[Caddy WAF](https://github.com/Developmi/caddy-waf):** Production-hardened Docker image with Caddy + Coraza WAF + OWASP CRS v4.29.0. Cosign-signed, SLSA provenance, Trivy scanning, non-root (UID 1337), multi-arch amd64/arm64.
